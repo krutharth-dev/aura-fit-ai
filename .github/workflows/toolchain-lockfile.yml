@@ -21,6 +21,7 @@ jobs:
           npm view eslint-config-next@16.5.1 dependencies peerDependencies --json
           npm view typescript-eslint@latest version peerDependencies --json
           npm view eslint-plugin-react@latest version peerDependencies --json
+          npm view typescript@6.0.3 version --json
       - name: Resolve upgraded toolchain
         run: |
           cp package-lock.json /tmp/old-lock.json
